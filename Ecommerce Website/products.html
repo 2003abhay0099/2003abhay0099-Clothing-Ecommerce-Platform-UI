@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop All | UrbanHues</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="UrbanHues"></a>
+            </div>
+
+            <div class="hamburger" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-item">Home</a></li>
+                <li><a href="products.html" class="nav-item">Shop</a></li>
+                <li><a href="cart.html" class="nav-item">Cart (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="section-title">Full Collection</h1>
+        
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500" class="prod-img" alt="Hoodie">
+                <div class="product-info">
+                    <h3>Streetwear Hoodie</h3>
+                    <p class="price">$55.00</p>
+                    <button class="cta-btn" onclick="addToCart('Streetwear Hoodie', 55)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500" class="prod-img" alt="Jeans">
+                <div class="product-info">
+                    <h3>Slim Fit Denim</h3>
+                    <p class="price">$40.00</p>
+                    <button class="cta-btn" onclick="addToCart('Slim Fit Denim', 40)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" class="prod-img" alt="Sneakers">
+                <div class="product-info">
+                    <h3>Urban Sneakers</h3>
+                    <p class="price">$120.00</p>
+                    <button class="cta-btn" onclick="addToCart('Urban Sneakers', 120)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500" class="prod-img" alt="Jacket">
+                <div class="product-info">
+                    <h3>Classic Leather</h3>
+                    <p class="price">$150.00</p>
+                    <button class="cta-btn" onclick="addToCart('Classic Leather', 150)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500" class="prod-img" alt="Tee">
+                <div class="product-info">
+                    <h3>Essential White Tee</h3>
+                    <p class="price">$25.00</p>
+                    <button class="cta-btn" onclick="addToCart('Essential White Tee', 25)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://next-buy.in/cdn/shop/files/fossil-modern-machine-automatic-mens-watch.webp?v=1761673419" class="prod-img" alt="Watch">
+                <div class="product-info">
+                    <h3>Modern Watch</h3>
+                    <p class="price">$85.00</p>
+                    <button class="cta-btn" onclick="addToCart('Modern Watch', 85)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500" class="prod-img" alt="Parka">
+                <div class="product-info">
+                    <h3>Winter Parka</h3>
+                    <p class="price">$180.00</p>
+                    <button class="cta-btn" onclick="addToCart('Winter Parka', 180)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500" class="prod-img" alt="Blazer">
+                <div class="product-info">
+                    <h3>Casual Blazer</h3>
+                    <p class="price">$95.00</p>
+                    <button class="cta-btn" onclick="addToCart('Casual Blazer', 95)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=500" class="prod-img" alt="T-Shirt">
+                <div class="product-info">
+                    <h3>Graphic T-Shirt</h3>
+                    <p class="price">$30.00</p>
+                    <button class="cta-btn" onclick="addToCart('Graphic T-Shirt', 30)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://img.theloom.in/blog/wp-content/uploads/2024/03/Thumb1-10.png" class="prod-img" alt="Dress">
+                <div class="product-info">
+                    <h3>Summer Dress</h3>
+                    <p class="price">$65.00</p>
+                    <button class="cta-btn" onclick="addToCart('Summer Dress', 65)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=500" class="prod-img" alt="Vans">
+                <div class="product-info">
+                    <h3>Old School Vans</h3>
+                    <p class="price">$75.00</p>
+                    <button class="cta-btn" onclick="addToCart('Old School Vans', 75)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1516762689617-e1cffcef479d?w=500" class="prod-img" alt="Sweater">
+                <div class="product-info">
+                    <h3>Knitted Sweater</h3>
+                    <p class="price">$50.00</p>
+                    <button class="cta-btn" onclick="addToCart('Knitted Sweater', 50)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000410500926001/g9r36b8G6aD-410500926001_1.jpg" class="prod-img" alt="Beanie">
+                <div class="product-info">
+                    <h3>Wool Beanie</h3>
+                    <p class="price">$20.00</p>
+                    <button class="cta-btn" onclick="addToCart('Wool Beanie', 20)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=500" class="prod-img" alt="Sweatpants">
+                <div class="product-info">
+                    <h3>Essential Sweats</h3>
+                    <p class="price">$45.00</p>
+                    <button class="cta-btn" onclick="addToCart('Essential Sweats', 45)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://hektor.in/cdn/shop/files/hektor-mens-open-button-polo-tshirt-obp2-pique-dark-blue-1.jpg?v=1759479264&width=2000" class="prod-img" alt="Polo">
+                <div class="product-info">
+                    <h3>Pique Polo</h3>
+                    <p class="price">$35.00</p>
+                    <button class="cta-btn" onclick="addToCart('Pique Polo', 35)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=500" class="prod-img" alt="Denim">
+                <div class="product-info">
+                    <h3>Raw Denim</h3>
+                    <p class="price">$110.00</p>
+                    <button class="cta-btn" onclick="addToCart('Raw Denim', 110)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images-static.nykaa.com/media/catalog/product/d/f/df25336B80507MG5180-7.jpg?tr=w-500" class="prod-img" alt="Sunglasses">
+                <div class="product-info">
+                    <h3>Aviator Shades</h3>
+                    <p class="price">$125.00</p>
+                    <button class="cta-btn" onclick="addToCart('Aviator Shades', 125)">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://5.imimg.com/data5/IOS/Default/2025/8/540745771/ZH/OF/JQ/122953519/product-jpeg-500x500.jpeg" class="prod-img" alt="Boots">
+                <div class="product-info">
+                    <h3>Chelsea Boots</h3>
+                    <p class="price">$140.00</p>
+                    <button class="cta-btn" onclick="addToCart('Chelsea Boots', 140)">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer style="background: #111; color: white; padding: 40px 8%; text-align: center; margin-top: 50px;">
+        <p>&copy; 2026 UrbanHues | Professional Portfolio Project</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

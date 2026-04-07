@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Checkout | UrbanHues</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="UrbanHues"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-item">Home</a></li>
+                <li><a href="products.html" class="nav-item">Shop</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container" style="max-width: 600px;">
+        <h1 class="section-title">Checkout</h1>
+
+        <div style="background: #f4f4f4; padding: 20px; border-radius: 8px; margin-bottom: 30px; border-left: 4px solid var(--primary);">
+            <p style="font-size: 0.9rem; color: #666;">Amount to Pay:</p>
+            <h2 style="font-weight: 800;">$<span id="payment-total">0</span></h2>
+        </div>
+
+        <form id="payment-form" style="display: flex; flex-direction: column; gap: 20px;">
+            <div>
+                <label style="display: block; font-size: 0.8rem; font-weight: 600; margin-bottom: 5px;">SHIPPING ADDRESS</label>
+                <input type="text" placeholder="Full Name" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 4px;">
+            </div>
+            
+            <div style="display: flex; gap: 10px;">
+                <input type="text" placeholder="City" required style="flex: 2; padding: 12px; border: 1px solid #ddd; border-radius: 4px;">
+                <input type="text" placeholder="ZIP" required style="flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 4px;">
+            </div>
+
+            <div style="margin-top: 10px;">
+                <label style="display: block; font-size: 0.8rem; font-weight: 600; margin-bottom: 5px;">CARD DETAILS</label>
+                <input type="text" placeholder="Card Number (0000 0000 0000 0000)" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 4px; margin-bottom: 10px;">
+                <div style="display: flex; gap: 10px;">
+                    <input type="text" placeholder="MM/YY" required style="flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 4px;">
+                    <input type="text" placeholder="CVV" required style="flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 4px;">
+                </div>
+            </div>
+
+            <button type="submit" class="cta-btn" style="width: 100%; padding: 15px; margin-top: 10px;">Pay Now</button>
+            <p style="text-align: center; font-size: 0.7rem; color: #999;">🔒 Encrypted & Secure Checkout</p>
+        </form>
+    </main>
+
+    <script src="main.js"></script>
+    <script>
+        // Calculate the total for the payment page
+        const cartData = JSON.parse(localStorage.getItem('trendCart')) || [];
+        const total = cartData.reduce((sum, item) => sum + item.price, 0);
+        document.getElementById('payment-total').innerText = total;
+
+        // Handle the "Purchase"
+        document.getElementById('payment-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Payment Successful! Thank you for your order.');
+            localStorage.removeItem('trendCart'); // Clear the cart
+            window.location.href = 'index.html'; // Go back to home
+        });
+    </script>
+</body>
+</html>

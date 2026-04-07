@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | UrbanHues</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="UrbanHues"></a>
+            </div>
+
+            <div class="hamburger" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-item">Home</a></li>
+                <li><a href="products.html" class="nav-item">Shop</a></li>
+                <li><a href="cart.html" class="nav-item">Cart (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="section-title">Your Shopping Cart</h1>
+
+        <div id="cart-wrapper" style="display: flex; flex-wrap: wrap; gap: 40px; margin-top: 30px;">
+            
+            <div id="cart-items-list" style="flex: 2; min-width: 300px;">
+                <p style="text-align: center; color: #888;">Loading your finds...</p>
+            </div>
+
+            <div class="cart-summary" style="flex: 1; min-width: 300px; background: #f9f9f9; padding: 30px; border-radius: 12px; height: fit-content;">
+                <h3 style="margin-bottom: 20px; border-bottom: 2px solid #eee; padding-bottom: 10px;">Order Summary</h3>
+                
+                <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                    <span>Subtotal</span>
+                    <span>$<span id="subtotal-price">0</span></span>
+                </div>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                    <span>Shipping</span>
+                    <span style="color: green;">FREE</span>
+                </div>
+                <hr style="margin: 20px 0; border: 0; border-top: 1px solid #ddd;">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 25px; font-weight: 800; font-size: 1.2rem;">
+                    <span>Total</span>
+                    <span>$<span id="total-price">0</span></span>
+                </div>
+
+                <a href="payment.html" class="cta-btn" style="width: 100%; text-align: center; display: block;">Proceed to Checkout</a>
+                <a href="products.html" style="display: block; text-align: center; margin-top: 15px; font-size: 0.8rem; color: #666; text-decoration: none;">Continue Shopping</a>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>
